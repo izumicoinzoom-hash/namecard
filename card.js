@@ -60,12 +60,12 @@ window.CARD = {
     {
       category: "Security",
       name: "BrightShield",
-      url: "https://withbt.com/digital-namecard/demos/brightcompliance/index.html",
+      url: "https://withbt.com/shoolies/brightshield/",
       desc: "中小企業向け経営の盾。コンプライアンス・BCP・組織図をワンストップで管理。",
       image: "works/brightshield.webp",
     },
     {
-      category: "Coming Soon",
+      category: "SaaS",
       name: "BrightCompliance",
       url: "https://withbt.com/digital-namecard/demos/brightcompliance/index.html",
       desc: "保険代理店向けコンプライアンス管理SaaS。態勢整備から教育・記録までをデジタル化。",

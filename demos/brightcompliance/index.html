@@ -3,23 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>BrightCompliance | 保険代理店のコンプライアンス管理SaaS</title>
-  <meta name="description" content="BrightCompliance - 保険代理店の態勢整備を、デジタルで。コンプライアンスチェック・教育管理・記録報告・アラート通知を一元管理。">
+  <title>BrightCompliance | 保険代理店向けコンプライアンス管理SaaS</title>
+  <meta name="description" content="損保協会の品質評価制度に対応。自己点検171項目・研修・資格・検証ワークフローをデジタルで一元管理。月額¥9,800〜・初月無料。運営：合同会社WBT。">
+  <meta property="og:title" content="BrightCompliance｜保険代理店向けコンプライアンス管理SaaS">
+  <meta property="og:description" content="自己点検171項目・研修・資格・検証を一元管理。9月末期限の損保協会品質評価に備える。月額¥9,800〜。">
+  <meta property="og:url" content="https://bright-compliance.com/">
+  <meta name="theme-color" content="#0b1220">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0a0a0a;
-      --bg-card: #141414;
-      --bg-card-hover: #1a1a1a;
-      --border: rgba(255, 255, 255, 0.08);
-      --text-primary: #f0f0f0;
-      --text-secondary: #a0a0a0;
-      --text-muted: #666;
-      --accent: #e67e22;
-      --accent-glow: rgba(230, 126, 34, 0.15);
-      --accent-glow-strong: rgba(230, 126, 34, 0.3);
+      --bg: #0b1220;
+      --bg-soft: #101a2e;
+      --bg-card: #131f36;
+      --bg-card-hover: #17264180;
+      --border: rgba(148, 178, 232, 0.14);
+      --border-strong: rgba(96, 165, 250, 0.35);
+      --text-primary: #eef3fb;
+      --text-secondary: #a7b6d0;
+      --text-muted: #6b7a99;
+      --brand: #3b82f6;
+      --brand-light: #60a5fa;
+      --brand-deep: #1e40af;
+      --brand-glow: rgba(59, 130, 246, 0.16);
+      --brand-glow-soft: rgba(59, 130, 246, 0.08);
+      --amber: #fbbf24;
+      --emerald: #34d399;
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -34,18 +44,20 @@
       color: var(--text-primary);
       overflow-x: hidden;
       -webkit-tap-highlight-color: transparent;
+      -webkit-font-smoothing: antialiased;
     }
 
     .container {
       width: 100%;
-      max-width: 420px;
-      padding: 0 20px env(safe-area-inset-bottom, 0);
-      padding-bottom: 60px;
+      max-width: 430px;
+      padding: 0 18px env(safe-area-inset-bottom, 0);
+      padding-bottom: 56px;
+      position: relative;
     }
 
     /* ===== Hero ===== */
     .hero {
-      padding: 56px 0 40px;
+      padding: 52px 6px 4px;
       text-align: center;
       position: relative;
     }
@@ -53,337 +65,430 @@
     .hero::before {
       content: '';
       position: absolute;
-      top: -60px;
+      top: -40px;
       left: 50%;
       transform: translateX(-50%);
-      width: 300px;
-      height: 300px;
-      background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+      width: 340px;
+      height: 340px;
+      background: radial-gradient(circle, var(--brand-glow) 0%, transparent 68%);
       pointer-events: none;
+      z-index: -1;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--brand-light);
+      background: var(--brand-glow-soft);
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 5px 14px;
+      margin-bottom: 22px;
     }
 
     .logo-mark {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 72px;
-      height: 72px;
+      width: 66px;
+      height: 66px;
       border-radius: 18px;
-      background: linear-gradient(135deg, #e67e22, #f5a623);
-      margin-bottom: 20px;
-      box-shadow: 0 4px 32px rgba(230, 126, 34, 0.25);
-      position: relative;
+      background: linear-gradient(140deg, #2563eb, #60a5fa);
+      margin-bottom: 18px;
+      box-shadow: 0 8px 30px rgba(37, 99, 235, 0.4), inset 0 1px 0 rgba(255,255,255,0.25);
     }
 
     .logo-mark svg {
-      width: 36px;
-      height: 36px;
-      fill: #fff;
+      width: 32px;
+      height: 32px;
+      fill: none;
+      stroke: #fff;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
-    .brand-name {
+    .brand-wordmark {
       font-family: 'Inter', sans-serif;
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 8px;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
     }
 
-    .hero-title {
-      font-size: 28px;
+    .brand-wordmark .bright { color: var(--brand-light); }
+
+    .hero-catch {
+      font-size: 21px;
       font-weight: 900;
-      line-height: 1.2;
-      margin-bottom: 4px;
-      letter-spacing: -0.5px;
+      line-height: 1.45;
+      margin-top: 18px;
+      letter-spacing: 0.01em;
     }
 
-    .hero-title .bright {
-      color: var(--accent);
+    .hero-catch .hl {
+      color: var(--brand-light);
     }
 
-    .hero-subtitle {
-      font-size: 14px;
-      font-weight: 300;
-      color: var(--text-secondary);
-      margin-top: 16px;
-      line-height: 1.7;
-    }
-
-    .hero-tagline {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 8px 20px;
-      border: 1px solid rgba(230, 126, 34, 0.3);
-      border-radius: 100px;
+    .hero-sub {
       font-size: 13px;
-      font-weight: 500;
-      color: var(--accent);
-      background: rgba(230, 126, 34, 0.06);
+      font-weight: 400;
+      color: var(--text-secondary);
+      margin-top: 12px;
+      line-height: 1.75;
+    }
+
+    /* ===== Urgency banner ===== */
+    .urgency {
+      margin-top: 26px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      text-align: left;
+      padding: 16px 16px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(251,191,36,0.10), rgba(251,191,36,0.03));
+      border: 1px solid rgba(251, 191, 36, 0.28);
+    }
+
+    .urgency-icon {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: rgba(251, 191, 36, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+
+    .urgency-body { flex: 1; min-width: 0; }
+
+    .urgency-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--amber);
+      margin-bottom: 3px;
+    }
+
+    .urgency-text {
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.6;
     }
 
     /* ===== Section ===== */
-    .section {
-      margin-top: 48px;
-    }
+    .section { margin-top: 44px; padding: 0 2px; }
 
     .section-label {
       font-family: 'Inter', sans-serif;
       font-size: 11px;
       font-weight: 600;
-      letter-spacing: 2px;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 16px;
+      color: var(--brand-light);
+      margin-bottom: 12px;
     }
 
     .section-title {
-      font-size: 20px;
+      font-size: 19px;
       font-weight: 700;
       margin-bottom: 20px;
-      line-height: 1.4;
+      line-height: 1.45;
     }
 
     /* ===== Feature Cards ===== */
-    .features {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
+    .features { display: flex; flex-direction: column; gap: 10px; }
 
     .feature-card {
       display: flex;
       align-items: flex-start;
-      gap: 16px;
-      padding: 20px;
+      gap: 14px;
+      padding: 18px 16px;
       background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      transition: background 0.2s, border-color 0.2s;
+      border-radius: 14px;
+      transition: border-color 0.2s, transform 0.15s;
     }
 
-    .feature-card:hover {
-      background: var(--bg-card-hover);
-      border-color: rgba(230, 126, 34, 0.15);
+    .feature-card:active {
+      transform: scale(0.99);
+      border-color: var(--border-strong);
     }
 
     .feature-icon {
       flex-shrink: 0;
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: var(--accent-glow);
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: var(--brand-glow);
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
     .feature-icon svg {
-      width: 22px;
-      height: 22px;
-      stroke: var(--accent);
+      width: 21px;
+      height: 21px;
+      stroke: var(--brand-light);
       fill: none;
       stroke-width: 1.8;
       stroke-linecap: round;
       stroke-linejoin: round;
     }
 
-    .feature-body {
-      flex: 1;
-      min-width: 0;
-    }
+    .feature-body { flex: 1; min-width: 0; }
 
     .feature-name {
-      font-size: 15px;
+      font-size: 14.5px;
       font-weight: 700;
       margin-bottom: 4px;
     }
 
-    .feature-desc {
-      font-size: 13px;
-      color: var(--text-secondary);
-      line-height: 1.6;
-    }
-
-    /* ===== Pricing ===== */
-    .pricing-card {
-      margin-top: 48px;
-      padding: 32px 24px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .pricing-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, #e67e22, #f5a623);
-    }
-
-    .pricing-badge {
+    .feature-name .tag {
       display: inline-block;
-      padding: 4px 14px;
-      border-radius: 100px;
-      background: var(--accent-glow);
-      color: var(--accent);
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 16px;
-    }
-
-    .pricing-label {
-      font-size: 13px;
-      color: var(--text-secondary);
-      margin-bottom: 8px;
-    }
-
-    .pricing-amount {
       font-family: 'Inter', sans-serif;
-      font-size: 42px;
+      font-size: 10px;
       font-weight: 700;
-      color: var(--text-primary);
-      line-height: 1;
+      color: var(--brand-light);
+      background: var(--brand-glow);
+      border-radius: 5px;
+      padding: 1px 6px;
+      margin-left: 6px;
+      vertical-align: middle;
     }
 
-    .pricing-amount .yen {
-      font-size: 20px;
-      font-weight: 500;
+    .feature-desc {
+      font-size: 12.5px;
       color: var(--text-secondary);
-      margin-right: 2px;
-    }
-
-    .pricing-amount .suffix {
-      font-size: 14px;
-      font-weight: 400;
-      color: var(--text-muted);
-      margin-left: 4px;
-    }
-
-    .pricing-note {
-      margin-top: 12px;
-      font-size: 12px;
-      color: var(--text-muted);
       line-height: 1.6;
     }
 
-    /* ===== CTA ===== */
-    .cta-section {
-      margin-top: 48px;
-      text-align: center;
-    }
-
-    .cta-text {
-      font-size: 14px;
-      color: var(--text-secondary);
-      margin-bottom: 20px;
-      line-height: 1.7;
-    }
-
-    .cta-button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-      padding: 16px 32px;
-      border: none;
-      border-radius: 14px;
-      background: linear-gradient(135deg, #e67e22, #f5a623);
-      color: #fff;
-      font-family: 'Noto Sans JP', sans-serif;
-      font-size: 16px;
-      font-weight: 700;
-      text-decoration: none;
-      cursor: pointer;
-      transition: transform 0.15s, box-shadow 0.15s;
-      box-shadow: 0 4px 24px rgba(230, 126, 34, 0.3);
-    }
-
-    .cta-button:active {
-      transform: scale(0.97);
-    }
-
-    .cta-button svg {
-      width: 18px;
-      height: 18px;
-      stroke: #fff;
-      fill: none;
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    /* ===== Target ===== */
-    .target-list {
+    /* ===== Pain list ===== */
+    .pain-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
     }
 
-    .target-list li {
+    .pain-list li {
       display: flex;
       align-items: center;
-      gap: 12px;
-      font-size: 14px;
+      gap: 11px;
+      font-size: 13px;
       color: var(--text-secondary);
-      padding: 12px 16px;
-      background: var(--bg-card);
+      padding: 12px 14px;
+      background: var(--bg-soft);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 11px;
+      line-height: 1.5;
     }
 
-    .target-list li .check {
+    .pain-list li .dot {
       flex-shrink: 0;
-      width: 20px;
-      height: 20px;
+      width: 18px;
+      height: 18px;
       border-radius: 50%;
-      background: var(--accent-glow);
+      background: var(--brand-glow);
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
-    .target-list li .check svg {
-      width: 12px;
-      height: 12px;
-      stroke: var(--accent);
+    .pain-list li .dot svg {
+      width: 11px;
+      height: 11px;
+      stroke: var(--brand-light);
       fill: none;
       stroke-width: 2.5;
       stroke-linecap: round;
       stroke-linejoin: round;
     }
 
+    /* ===== Pricing ===== */
+    .pricing { display: flex; flex-direction: column; gap: 10px; }
+
+    .plan {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 16px 18px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      position: relative;
+    }
+
+    .plan.featured {
+      border-color: var(--border-strong);
+      background: linear-gradient(135deg, rgba(59,130,246,0.12), var(--bg-card));
+    }
+
+    .plan-ribbon {
+      position: absolute;
+      top: -9px;
+      right: 14px;
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #fff;
+      background: linear-gradient(135deg, #2563eb, #60a5fa);
+      border-radius: 20px;
+      padding: 3px 10px;
+      box-shadow: 0 3px 12px rgba(37,99,235,0.4);
+    }
+
+    .plan-meta { min-width: 0; }
+
+    .plan-name {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 3px;
+    }
+
+    .plan-for {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .plan-price {
+      flex-shrink: 0;
+      text-align: right;
+      font-family: 'Inter', sans-serif;
+      font-weight: 800;
+      font-size: 22px;
+      white-space: nowrap;
+    }
+
+    .plan-price .yen { font-size: 13px; font-weight: 600; color: var(--text-secondary); margin-right: 1px; }
+    .plan-price .per { display: block; font-size: 10.5px; font-weight: 500; color: var(--text-muted); margin-top: 1px; }
+
+    .pricing-note {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .pricing-note .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--emerald);
+      background: rgba(52, 211, 153, 0.10);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      border-radius: 20px;
+      padding: 4px 11px;
+    }
+
+    /* ===== CTA ===== */
+    .cta-section { margin-top: 44px; text-align: center; padding: 0 2px; }
+
+    .cta-lead {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+      line-height: 1.75;
+    }
+
+    .cta-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 16px 24px;
+      border: none;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      color: #fff;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.15s;
+      box-shadow: 0 6px 24px rgba(37, 99, 235, 0.4);
+    }
+
+    .cta-button:active { transform: scale(0.98); }
+
+    .cta-button svg {
+      width: 17px; height: 17px;
+      stroke: #fff; fill: none;
+      stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+    }
+
+    .cta-button.secondary {
+      margin-top: 10px;
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      color: var(--brand-light);
+      box-shadow: none;
+      font-size: 14px;
+    }
+
+    .cta-note {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+
     /* ===== Footer ===== */
     .footer {
-      margin-top: 56px;
-      padding: 24px 0;
+      margin-top: 48px;
+      padding: 24px 0 0;
       border-top: 1px solid var(--border);
       text-align: center;
     }
 
     .footer-brand {
+      display: inline-block;
       font-family: 'Inter', sans-serif;
       font-size: 12px;
-      font-weight: 600;
-      color: var(--text-muted);
-      letter-spacing: 1px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      letter-spacing: 0.06em;
       margin-bottom: 6px;
+      text-decoration: none;
     }
+    .footer-brand:active { opacity: 0.7; }
 
-    .footer-copy {
-      font-size: 11px;
-      color: var(--text-muted);
+    .footer-brand .bright { color: var(--brand-light); }
+
+    .footer-copy { font-size: 11px; color: var(--text-muted); line-height: 1.7; }
+
+    .footer-links { margin-top: 10px; font-size: 11px; }
+    .footer-links a { color: var(--text-muted); text-decoration: none; }
+    .footer-links a:active { color: var(--brand-light); }
+    .footer-links span { color: var(--text-muted); margin: 0 6px; opacity: 0.5; }
+
+    /* ===== Fade-in ===== */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .fade-in { opacity: 1; transform: none; transition: none; }
     }
   </style>
 </head>
@@ -391,114 +496,192 @@
   <div class="container">
 
     <!-- Hero -->
-    <section class="hero">
+    <section class="hero fade-in">
+      <div class="hero-badge">保険代理店向け コンプライアンス管理SaaS</div>
       <div class="logo-mark">
-        <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
       </div>
-      <div class="brand-name">BrightCompliance</div>
-      <h1 class="hero-title"><span class="bright">Bright</span>Compliance</h1>
-      <p class="hero-subtitle">保険代理店の態勢整備を、デジタルで。</p>
-      <span class="hero-tagline">Insurance Compliance SaaS</span>
+      <div class="brand-wordmark"><span class="bright">Bright</span>Compliance</div>
+      <h1 class="hero-catch">代理店コンプライアンスを、<br><span class="hl">デジタルで、簡単に。</span></h1>
+      <p class="hero-sub">損保協会の自己点検171項目・研修記録・募集人資格・<br>検証ワークフローを、ひとつのシステムで一元管理。</p>
+
+      <div class="urgency">
+        <div class="urgency-icon">⏳</div>
+        <div class="urgency-body">
+          <div class="urgency-title">9月末が最初の期限です</div>
+          <div class="urgency-text">2026年4月開始の「代理店業務の品質評価制度」。自己点検の結果は2027年10月からの代理店手数料・委託区分に直結します。</div>
+        </div>
+      </div>
     </section>
 
     <!-- Features -->
-    <section class="section">
+    <section class="section fade-in">
       <div class="section-label">Features</div>
-      <h2 class="section-title">4つの機能で<br>コンプラ業務を効率化</h2>
+      <h2 class="section-title">品質評価への備えを、<br>まとめて解決します</h2>
       <div class="features">
 
         <div class="feature-card">
           <div class="feature-icon">
-            <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 13l2 2 4-4"/></svg>
           </div>
           <div class="feature-body">
-            <div class="feature-name">コンプライアンスチェック</div>
-            <div class="feature-desc">法令遵守状況の自動診断。<br>現状の態勢を可視化します。</div>
+            <div class="feature-name">自己点検の管理<span class="tag">171項目</span></div>
+            <div class="feature-desc">損保協会の点検項目をデジタル化。証跡とあわせて整理し、進捗をひと目で把握できます。</div>
           </div>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 6.5A8 8 0 006 4.5c-1 0-2 .2-3 .5v13A8 8 0 016 17.5a8 8 0 016 2 8 8 0 016-2 8 8 0 013 .5v-13c-1-.3-2-.5-3-.5a8 8 0 00-6 2z"/><path d="M12 6.5v13"/></svg>
           </div>
           <div class="feature-body">
-            <div class="feature-name">教育・研修管理</div>
-            <div class="feature-desc">eラーニング進捗の一元管理。<br>誰が何を完了したか一目で把握。</div>
+            <div class="feature-name">研修・募集人資格の記録</div>
+            <div class="feature-desc">改正保険業法研修やeラーニングの受講状況、資格の有効期限をまとめて記録・管理。</div>
           </div>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">
-            <svg viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/><path d="M20 12v6a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h9"/></svg>
           </div>
           <div class="feature-body">
-            <div class="feature-name">記録・報告</div>
-            <div class="feature-desc">監査対応の記録をデジタル化。<br>紙の管理から解放されます。</div>
+            <div class="feature-name">検証ワークフロー</div>
+            <div class="feature-desc">確認・承認の流れをシステム化。誰が・いつ・何を検証したかの記録が自動で残ります。</div>
           </div>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">
-            <svg viewBox="0 0 24 24"><path d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg>
           </div>
           <div class="feature-body">
-            <div class="feature-name">アラート通知</div>
-            <div class="feature-desc">期限切れ・未完了を自動通知。<br>対応漏れを未然に防ぎます。</div>
+            <div class="feature-name">期限アラート通知</div>
+            <div class="feature-desc">提出期限・研修の未完了・資格の更新漏れを自動で通知。対応漏れを未然に防ぎます。</div>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+          </div>
+          <div class="feature-body">
+            <div class="feature-name">顧客情報を持たない設計</div>
+            <div class="feature-desc">氏名・住所などの個人情報は保存できない構造。漏洩リスクを最小化し、管理負担を軽減します。</div>
           </div>
         </div>
 
       </div>
     </section>
 
-    <!-- Target -->
-    <section class="section">
+    <!-- Pain -->
+    <section class="section fade-in">
       <div class="section-label">Who it's for</div>
       <h2 class="section-title">こんな課題はありませんか？</h2>
-      <ul class="target-list">
+      <ul class="pain-list">
         <li>
-          <span class="check"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
-          態勢整備の対応が属人化している
+          <span class="dot"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
+          171項目、どこから手を付けていいか分からない
         </li>
         <li>
-          <span class="check"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
+          <span class="dot"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
+          乗合で、会社ごとに同じ証跡を用意している
+        </li>
+        <li>
+          <span class="dot"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
           研修の受講状況を把握できていない
         </li>
         <li>
-          <span class="check"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
-          監査時に記録を探すのに時間がかかる
-        </li>
-        <li>
-          <span class="check"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
+          <span class="dot"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
           期限管理がExcelや紙に依存している
         </li>
       </ul>
     </section>
 
     <!-- Pricing -->
-    <section class="pricing-card">
-      <span class="pricing-badge">Coming Soon</span>
-      <div class="pricing-label">月額利用料</div>
-      <div class="pricing-amount">
-        <span class="yen">&yen;</span>9,800<span class="suffix">〜 / 月</span>
+    <section class="section fade-in">
+      <div class="section-label">Pricing</div>
+      <h2 class="section-title">代理店の規模に合わせた3プラン</h2>
+      <div class="pricing">
+
+        <div class="plan">
+          <div class="plan-meta">
+            <div class="plan-name">BASIC</div>
+            <div class="plan-for">小規模代理店・個人事業向け</div>
+          </div>
+          <div class="plan-price"><span class="yen">¥</span>9,800<span class="per">/ 月（税抜）</span></div>
+        </div>
+
+        <div class="plan featured">
+          <span class="plan-ribbon">人気</span>
+          <div class="plan-meta">
+            <div class="plan-name">STANDARD</div>
+            <div class="plan-for">中規模・乗合代理店向け</div>
+          </div>
+          <div class="plan-price"><span class="yen">¥</span>19,800<span class="per">/ 月（税抜）</span></div>
+        </div>
+
+        <div class="plan">
+          <div class="plan-meta">
+            <div class="plan-name">PREMIUM</div>
+            <div class="plan-for">大規模代理店・保険会社向け</div>
+          </div>
+          <div class="plan-price"><span class="yen">¥</span>39,800<span class="per">/ 月（税抜）</span></div>
+        </div>
+
       </div>
-      <p class="pricing-note">代理店の規模に応じたプランをご用意予定です。<br>詳細は正式リリース時にご案内いたします。</p>
+      <div class="pricing-note">
+        <span class="pill">✓ 初月無料</span>
+        <span class="pill">✓ 初期費用0円</span>
+        <span>IT導入補助金 申請準備中</span>
+      </div>
     </section>
 
     <!-- CTA -->
-    <section class="cta-section">
-      <p class="cta-text">導入のご相談・デモのご依頼など<br>お気軽にお問い合わせください。</p>
-      <a href="mailto:izumi.coinzoom@gmail.com?subject=BrightCompliance%20お問い合わせ" class="cta-button">
-        <svg viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-        お問い合わせ
+    <section class="cta-section fade-in">
+      <p class="cta-lead">まずは登録不要で自己点検をお試しいただけます。<br>導入のご相談・デモも承ります。</p>
+      <a href="https://bright-compliance.com/demo" class="cta-button">
+        <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+        自己点検を体験する（登録不要）
       </a>
+      <a href="mailto:info@withbt.com?subject=BrightCompliance%20%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B" class="cta-button secondary">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M2 7l10 6 10-6"/></svg>
+        メールで問い合わせる
+      </a>
+      <p class="cta-note">info@withbt.com までお気軽にご連絡ください</p>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-      <div class="footer-brand">WBT LLC</div>
-      <div class="footer-copy">&copy; 2026 WBT LLC. All rights reserved.</div>
+      <a class="footer-brand" href="https://bright-compliance.com/"><span class="bright">Bright</span>Compliance</a>
+      <div class="footer-copy">運営：合同会社WBT<br>&copy; 2026 WBT LLC. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="https://bright-compliance.com/terms/">利用規約</a>
+        <span>·</span>
+        <a href="https://bright-compliance.com/privacy/">プライバシー</a>
+        <span>·</span>
+        <a href="https://bright-compliance.com/tokushoho/">特商法表記</a>
+      </div>
     </footer>
 
   </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var els = document.querySelectorAll('.fade-in');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        els.forEach(function (el) { observer.observe(el); });
+      } else {
+        els.forEach(function (el) { el.classList.add('visible'); });
+      }
+    });
+  </script>
 </body>
 </html>
