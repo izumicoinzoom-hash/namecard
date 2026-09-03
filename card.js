@@ -86,9 +86,18 @@ window.CARD = {
     website: "https://www.kiyota-cars.com",
   },
 
+  // 面談予約（owner-editorial テンプレの Contact 章に出る）。
+  // 名刺を渡した相手が、その場で日程を選べるようにする。
+  // 仮予約→承認制なので、勝手に予定が埋まることはない。
+  booking: {
+    url: "https://withbt.com/meet/soudan",
+    label: "30分の相談を予約する",
+    note: "空いている日時をその場で選べます",
+  },
+
   sns: [
     { type: "line-official", id: "https://lin.ee/SJVNO5k", badge: "WBT公式" },
-    { type: "line", id: "https://line.me/ti/p/Q_Lhjmw-hp", badge: "個人" },
+    { type: "line", id: "https://line.me/ti/p/EMMBatwvWP", badge: "個人" },
     { type: "whatsapp", id: "818039461430" },
   ],
 

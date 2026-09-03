@@ -403,6 +403,27 @@
     ];
     if (rows.length) contactChapChildren.push(el("div", { class: "bc-oe-rows bc-oe-rv bc-oe-d1" }, rows));
     if (snsWrap) contactChapChildren.push(snsWrap);
+
+    // 面談予約への導線（任意）。card.booking.url がある時だけ描画するので、
+    // 未設定の既存カードは従来どおり何も変わらない。
+    // 名刺は渡した瞬間がいちばん温度が高いので、連絡先保存より前に置く。
+    var booking = card.booking || {};
+    if (nonEmpty(booking.url)) {
+      var bookChildren = [
+        el("a", {
+          class: "bc-oe-book",
+          href: absoluteUrl(booking.url),
+          target: "_blank",
+          rel: "noopener",
+          text: nonEmpty(booking.label) ? booking.label : "日程を選んで相談する",
+        }),
+      ];
+      if (nonEmpty(booking.note)) {
+        bookChildren.push(el("div", { class: "bc-oe-book-note", text: booking.note }));
+      }
+      contactChapChildren.push(el("div", { class: "bc-oe-book-wrap bc-oe-rv bc-oe-d2" }, bookChildren));
+    }
+
     contactChapChildren.push(el("div", { class: "bc-oe-save-wrap" }, [saveBtn, saveNote]));
 
     // QR描画は core.renderQr（統一ヘルパ）に委譲。owner-editorial固有クラス

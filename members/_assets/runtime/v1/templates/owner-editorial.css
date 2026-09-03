@@ -521,6 +521,38 @@ div.bc-owner-editorial {
   fill: currentColor;
 }
 
+/* 面談予約CTA（card.booking がある時だけ描画される）。
+   保存ボタンとは役割が違うので、塗りつぶしではなく枠線にして一段引いた見え方にする。 */
+.bc-owner-editorial .bc-oe-book-wrap {
+  margin-top: 24px;
+}
+.bc-owner-editorial .bc-oe-book {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 58px;
+  border-radius: 12px;
+  border: 1px solid var(--bc-oe-accent, #e8703a);
+  color: var(--bc-oe-accent, #e8703a);
+  font-family: var(--bc-oe-sans);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.18s var(--bc-oe-ease), color 0.18s var(--bc-oe-ease), transform 0.12s var(--bc-oe-ease);
+}
+.bc-owner-editorial .bc-oe-book:active {
+  transform: scale(0.97);
+  background: var(--bc-oe-accent, #e8703a);
+  color: #0a0a0a;
+}
+.bc-owner-editorial .bc-oe-book-note {
+  font-size: 11.5px;
+  color: var(--bc-oe-ink-faint);
+  text-align: center;
+  margin-top: 10px;
+}
+
 /* Primary Save button */
 .bc-owner-editorial .bc-oe-save-wrap {
   margin-top: 26px;
