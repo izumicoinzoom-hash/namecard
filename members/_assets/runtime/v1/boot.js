@@ -16,6 +16,16 @@
   var CURRENT_SCRIPT = document.currentScript;
   var RUNTIME_BASE = resolveRuntimeBase(CURRENT_SCRIPT);
   var DEFAULT_TEMPLATE = "bright";
+
+  // runtime配下(core/icons/templates)のキャッシュバスター。
+  // 本番のアセットは max-age=604800（7日）で、従来これらはバージョン無しで
+  // 読み込んでいたため、runtime を直しても最大7日は旧版が使われ続けていた。
+  // runtime を更新したらこの値を上げる。シェル側の boot.js?v= も同じ値に揃える
+  // （boot.js 自体が更新されないと、この定数も新しくならないため）。
+  var RUNTIME_VER = "20260904";
+  function v(url) {
+    return url + (url.indexOf("?") === -1 ? "?v=" : "&v=") + RUNTIME_VER;
+  }
   var qs = parseQuery(location.search);
   var DEBUG = qs.debug === "1";
 
@@ -170,7 +180,7 @@
     var validation = { ok: false, errors: ["window.CARD が未定義です"], warnings: [] };
 
     try {
-      loadScript(RUNTIME_BASE + "core.js", function () {
+      loadScript(v(RUNTIME_BASE + "core.js"), function () {
         try {
           validation = window.BrightCardCore.validateCard(card);
         } catch (e) {
@@ -183,14 +193,14 @@
           return;
         }
 
-        loadScript(RUNTIME_BASE + "icons.js", function () {
+        loadScript(v(RUNTIME_BASE + "icons.js"), function () {
           var template = (card.design && card.design.template) || DEFAULT_TEMPLATE;
-          var validTemplates = ["bright", "aura", "editorial", "washi", "minimal", "onyx", "alloy", "kiln", "flux", "kinari", "owner-editorial"]; // 実装済みテンプレ一覧
+          var validTemplates = ["bright", "aura", "editorial", "washi", "minimal", "onyx", "alloy", "kiln", "flux", "kinari", "owner-editorial", "wbt-editorial"]; // 実装済みテンプレ一覧
           if (validTemplates.indexOf(template) === -1) template = DEFAULT_TEMPLATE;
 
-          loadCss(RUNTIME_BASE + "templates/" + template + ".css");
+          loadCss(v(RUNTIME_BASE + "templates/" + template + ".css"));
           loadScript(
-            RUNTIME_BASE + "templates/" + template + ".js",
+            v(RUNTIME_BASE + "templates/" + template + ".js"),
             function () {
               try {
                 var renderer = window.BrightCardTemplates && window.BrightCardTemplates[template];
