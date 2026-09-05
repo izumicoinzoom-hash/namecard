@@ -67,7 +67,7 @@ window.CARD = {
     {
       category: "SaaS",
       name: "BrightCompliance",
-      url: "https://withbt.com/digital-namecard/demos/brightcompliance/index.html",
+      url: "https://withbt.com/brightcompliance/",
       desc: "保険代理店向けコンプライアンス管理SaaS。態勢整備から教育・記録までをデジタル化。",
       image: "works/brightcompliance.webp",
     },

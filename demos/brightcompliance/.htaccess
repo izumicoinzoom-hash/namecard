@@ -1,0 +1,7 @@
+# BrightCompliance の紹介LPは 2026-09-05 に /brightcompliance/ へ移設。
+# 名刺は NFC で配布済みで旧URLがどこに残っているか追い切れないため、
+# ここは恒久的に 301 を維持する（このディレクトリに index.html は置かない）。
+#
+# Redirect だとマッチ後の残り（/index.html）が継ぎ足されて //index.html になるため、
+# 残りを飲み込む RedirectMatch を使う。
+RedirectMatch 301 ^/digital-namecard/demos/brightcompliance(/.*)?$ https://withbt.com/brightcompliance/
