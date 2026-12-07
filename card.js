@@ -100,7 +100,7 @@ window.CARD = {
 
   sns: [
     { type: "line-official", id: "https://lin.ee/SJVNO5k", badge: "WBT公式" },
-    { type: "line", id: "https://line.me/ti/p/EMMBatwvWP", badge: "個人" },
+    { type: "line", id: "https://line.me/ti/p/y_ybYG_Jah", badge: "個人" },
     { type: "whatsapp", id: "818039461430" },
   ],
 
