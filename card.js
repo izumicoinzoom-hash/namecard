@@ -112,6 +112,7 @@ window.CARD = {
   vcard: {
     filename: "kiyota_kemmei",
     org: "合同会社WBT",
+    note: "AI活用・業務の仕組みづくり・人材育成（自動車整備の現場から）",
   },
 
   updates: [
