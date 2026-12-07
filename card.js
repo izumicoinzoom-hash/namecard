@@ -15,32 +15,32 @@ window.CARD = {
 
   positions: [
     {
-      company: "株式会社清田自動車",
-      role: "代表取締役",
-      url: "https://www.kiyota-cars.com",
-      desc: "熊本・近見の自動車整備／鈑金。車検・整備・新車中古車販売・保険・レッカー。",
-    },
-    {
       company: "合同会社WBT",
       role: "代表社員",
       url: "https://withbt.com",
-      desc: "With Bright Tomorrow。テクノロジーで中小企業の明日を明るくする。",
+      desc: "働く人を笑顔に。自動車整備の現場で培った知恵を、AI・業務の仕組みづくり・人材育成で、ほかの現場へ届けています。",
+    },
+    {
+      company: "株式会社清田自動車",
+      role: "代表取締役",
+      url: "https://www.kiyota-cars.com",
+      desc: "熊本・近見で、車検・整備・鈑金から車の販売・保険・レッカーまで。地域の暮らしと、働く人の安心を支えています。",
     },
   ],
 
-  tagline: "情の伝播 — テクノロジーと人の温もりで、明日をもっと明るくする。",
+  tagline: "情の伝播 — 働く人を笑顔に。利益も、誇りも、次世代へ。",
 
   philosophy: {
-    label: "",
+    label: "情の伝播",
     text:
-      "情を、伝播させる。感情・情報・熱情を織り合わせ、明日をもっと明るくする。\n\n" +
-      "自動車の現場から生まれた「人の温もり」と、テクノロジーの力。その二つを重ねることが、清田兼明の仕事の芯にある。",
+      "人に寄り添う「信情」。\n自ら現場で確かめる「実情」。\n変化をワクワクする挑戦に変える「熱情」。\n\nこの3つの「情」を、人から人へ、現場から現場へ広げていく。\n\n" +
+      "私自身も、自動車整備の現場に立つ経営者です。日々の仕事がもっとスムーズに回ること。国籍を問わず、仲間が学び、成長できること。その積み重ねで、利益と誇りが次の世代へ続く現場をつくります。",
   },
 
   // metrics は実数値確定まで書かない（追加すれば Proof 章が自動点灯・採番も自動）。
   // 例) metrics: [{ value: 00, suffix: "年", label: "創業からの歩み" }],
 
-  worksIntro: "合同会社WBTが提供するプロダクト。気になるものは、そのままご相談ください。",
+  worksIntro: "現場の仕事を整える仕組みと、人が育つ学び。自社の課題に向き合う中で生まれたサービスを、同じ悩みを持つ現場へ届けています。",
 
   products: [
     {
@@ -82,9 +82,12 @@ window.CARD = {
       display: "熊本県熊本市南区近見7丁目12番20号",
     },
     phone: "080-3946-1430",
-    email: "izumi.coinzoom@gmail.com",
-    website: "https://www.kiyota-cars.com",
+    email: "info@withbt.com",
+    website: "https://withbt.com",
   },
+
+  // 連絡先登録（vCard）に、清田自動車のサイトも2つ目のURLとして入れる
+  businesses: [{ name: "株式会社清田自動車", url: "https://www.kiyota-cars.com" }],
 
   // 面談予約（owner-editorial テンプレの Contact 章に出る）。
   // 名刺を渡した相手が、その場で日程を選べるようにする。
@@ -101,15 +104,14 @@ window.CARD = {
     { type: "whatsapp", id: "818039461430" },
   ],
 
-  // Contact章のQR（cmp-owner/card.js の segno生成MECARD SVGをそのまま流用）
+  // Contact章のQR（segno生成MECARD・2026-12-07 WBT版：info@withbt.com / withbt.com / 合同会社WBT）
   qr: {
-    svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 55 55" preserveAspectRatio="xMidYMid meet" class="segno"><path fill="#f4f2ec" d="M0 0h55v55h-55z"/><path class="qrline" stroke="#0a0a0a" d="M3 3.5h7m2 0h1m3 0h5m2 0h1m1 0h1m1 0h1m1 0h3m1 0h3m1 0h3m3 0h1m1 0h7m-49 1h1m5 0h1m3 0h1m3 0h1m2 0h1m2 0h1m4 0h1m1 0h2m5 0h2m2 0h3m1 0h1m5 0h1m-49 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m1 0h4m1 0h1m3 0h1m1 0h1m1 0h1m3 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-49 1h1m1 0h3m1 0h1m6 0h2m1 0h3m2 0h3m3 0h3m4 0h1m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-49 1h1m1 0h3m1 0h1m4 0h5m2 0h3m1 0h5m1 0h1m1 0h1m3 0h2m6 0h1m1 0h3m1 0h1m-49 1h1m5 0h1m1 0h2m4 0h2m1 0h1m2 0h1m1 0h1m3 0h5m7 0h1m3 0h1m5 0h1m-49 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-40 1h1m1 0h3m3 0h1m4 0h1m3 0h1m2 0h2m1 0h1m2 0h2m2 0h2m-41 1h1m2 0h1m1 0h2m1 0h3m1 0h1m1 0h3m1 0h2m2 0h5m1 0h1m1 0h2m1 0h1m2 0h3m1 0h2m1 0h1m-44 1h1m1 0h3m2 0h1m3 0h2m1 0h1m3 0h5m2 0h1m10 0h1m2 0h1m2 0h6m-48 1h1m1 0h1m3 0h1m2 0h1m1 0h4m4 0h3m2 0h1m2 0h2m2 0h2m1 0h2m1 0h1m3 0h2m3 0h3m-49 1h1m1 0h1m1 0h2m2 0h1m1 0h5m1 0h1m3 0h1m1 0h1m2 0h1m2 0h6m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m-47 1h1m1 0h2m1 0h2m2 0h2m1 0h1m1 0h2m3 0h1m4 0h1m2 0h7m2 0h3m2 0h3m-43 1h1m4 0h2m1 0h4m4 0h3m2 0h3m3 0h1m1 0h1m2 0h2m1 0h1m2 0h2m1 0h2m2 0h1m-47 1h3m2 0h1m1 0h1m1 0h1m3 0h1m2 0h2m1 0h1m4 0h1m2 0h1m2 0h1m1 0h1m4 0h3m2 0h1m4 0h1m-46 1h2m4 0h1m2 0h1m3 0h3m1 0h1m1 0h1m1 0h4m2 0h2m2 0h2m2 0h3m3 0h3m-47 1h1m3 0h1m1 0h6m2 0h4m6 0h2m1 0h2m5 0h2m1 0h1m2 0h3m1 0h1m1 0h2m-48 1h1m6 0h3m1 0h1m7 0h1m1 0h1m3 0h1m1 0h5m2 0h1m1 0h1m4 0h1m1 0h1m-44 1h1m2 0h2m1 0h1m1 0h1m2 0h1m1 0h5m2 0h2m1 0h1m1 0h3m2 0h2m2 0h2m2 0h1m6 0h2m-43 1h2m3 0h5m1 0h1m1 0h2m2 0h2m1 0h3m2 0h2m1 0h1m1 0h4m8 0h1m1 0h1m-48 1h6m2 0h1m9 0h3m1 0h2m1 0h1m1 0h2m1 0h1m4 0h1m2 0h2m2 0h1m2 0h3m-47 1h1m2 0h1m2 0h2m1 0h1m1 0h1m2 0h1m4 0h2m3 0h1m1 0h2m2 0h3m2 0h5m1 0h2m1 0h1m1 0h1m-49 1h1m2 0h6m2 0h3m1 0h2m2 0h2m1 0h6m1 0h1m1 0h5m2 0h1m1 0h5m3 0h1m-49 1h5m3 0h2m5 0h1m2 0h5m3 0h6m2 0h1m1 0h1m3 0h1m3 0h2m-45 1h1m1 0h2m1 0h1m1 0h1m1 0h2m5 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h8m2 0h1m1 0h1m1 0h2m1 0h1m-45 1h2m3 0h2m1 0h2m1 0h1m1 0h1m1 0h2m2 0h1m3 0h1m2 0h1m1 0h1m2 0h4m2 0h1m3 0h1m2 0h1m-48 1h1m1 0h1m1 0h5m4 0h1m2 0h4m1 0h7m1 0h1m1 0h2m1 0h2m2 0h1m1 0h6m2 0h1m-48 1h1m2 0h1m3 0h1m3 0h1m2 0h2m5 0h2m1 0h1m2 0h4m1 0h1m1 0h1m2 0h2m1 0h3m1 0h1m-46 1h2m1 0h1m1 0h2m3 0h2m1 0h2m1 0h1m3 0h3m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m5 0h5m1 0h1m1 0h1m-47 1h1m1 0h2m2 0h1m2 0h6m1 0h3m1 0h6m1 0h1m1 0h2m5 0h1m4 0h1m1 0h2m-44 1h1m2 0h1m3 0h2m2 0h1m1 0h5m1 0h1m3 0h1m1 0h1m1 0h4m2 0h2m1 0h2m1 0h1m2 0h4m-48 1h2m1 0h2m2 0h1m3 0h3m1 0h3m2 0h2m1 0h3m1 0h2m1 0h1m1 0h2m7 0h4m2 0h1m-46 1h1m1 0h2m1 0h2m4 0h1m1 0h2m1 0h1m2 0h2m1 0h1m2 0h1m1 0h1m2 0h5m3 0h1m1 0h5m-44 1h2m1 0h1m2 0h1m1 0h13m4 0h1m3 0h1m3 0h1m3 0h2m2 0h1m1 0h2m-48 1h1m3 0h2m3 0h1m1 0h1m3 0h5m5 0h1m2 0h5m2 0h1m1 0h2m1 0h2m2 0h4m-49 1h4m1 0h1m2 0h1m2 0h2m2 0h2m1 0h7m1 0h2m3 0h1m2 0h1m1 0h3m5 0h1m2 0h2m-48 1h1m2 0h1m1 0h3m1 0h2m1 0h2m2 0h1m1 0h1m2 0h1m1 0h5m1 0h3m3 0h2m3 0h1m1 0h1m2 0h1m1 0h1m-49 1h2m1 0h1m4 0h1m1 0h2m4 0h1m1 0h2m1 0h2m4 0h1m1 0h1m2 0h3m2 0h1m1 0h2m2 0h1m1 0h1m-45 1h1m3 0h3m1 0h1m2 0h1m2 0h2m1 0h1m2 0h3m2 0h1m1 0h1m2 0h3m1 0h2m1 0h2m2 0h2m4 0h1m-48 1h3m4 0h1m2 0h3m1 0h1m1 0h1m3 0h3m1 0h1m1 0h2m1 0h4m2 0h3m2 0h4m3 0h1m-49 1h3m3 0h1m1 0h3m1 0h3m2 0h1m1 0h9m4 0h1m2 0h2m1 0h1m1 0h5m1 0h1m1 0h1m-41 1h4m1 0h2m1 0h1m3 0h3m3 0h1m1 0h2m6 0h1m1 0h3m3 0h1m1 0h1m-47 1h7m4 0h1m1 0h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h2m2 0h1m3 0h2m1 0h1m1 0h2m1 0h2m-49 1h1m5 0h1m1 0h5m4 0h1m2 0h3m3 0h1m3 0h2m1 0h5m2 0h1m3 0h1m1 0h1m-47 1h1m1 0h3m1 0h1m6 0h6m2 0h6m1 0h1m2 0h1m1 0h1m1 0h2m2 0h7m-46 1h1m1 0h3m1 0h1m1 0h3m2 0h2m2 0h2m1 0h1m1 0h1m1 0h2m1 0h1m4 0h2m2 0h1m3 0h1m1 0h1m2 0h1m2 0h1m-49 1h1m1 0h3m1 0h1m3 0h1m2 0h1m2 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h4m2 0h1m1 0h2m6 0h5m-49 1h1m5 0h1m3 0h1m1 0h1m4 0h1m3 0h2m1 0h4m1 0h4m1 0h1m5 0h2m2 0h3m-47 1h7m1 0h1m3 0h5m2 0h3m1 0h5m3 0h1m3 0h1m8 0h1m2 0h2"/></svg>',
+    svg: '<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 49 49" class="segno"><path fill="#f4f2ec" d="M0 0h49v49h-49z"/><path class="qrline" stroke="#0a0a0a" d="M4 4.5h7m2 0h2m3 0h3m1 0h2m2 0h3m2 0h1m1 0h1m4 0h7m-41 1h1m5 0h1m3 0h3m1 0h1m1 0h3m4 0h1m3 0h2m3 0h1m1 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m4 0h2m1 0h2m1 0h2m1 0h2m2 0h2m4 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m4 0h1m1 0h2m4 0h2m4 0h1m1 0h1m2 0h3m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m2 0h1m2 0h1m3 0h1m4 0h1m1 0h1m1 0h2m1 0h3m1 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m1 0h3m4 0h1m2 0h5m2 0h1m1 0h3m1 0h1m2 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-32 1h1m2 0h1m3 0h2m4 0h1m2 0h1m1 0h1m-28 1h1m2 0h1m1 0h2m1 0h1m2 0h2m4 0h1m2 0h2m3 0h1m6 0h2m1 0h1m-34 1h1m1 0h2m2 0h3m3 0h2m1 0h1m1 0h2m5 0h2m1 0h1m3 0h2m3 0h3m-41 1h2m1 0h2m1 0h1m1 0h1m2 0h4m1 0h2m1 0h1m3 0h1m1 0h1m1 0h2m2 0h2m1 0h2m2 0h2m-38 1h1m2 0h1m5 0h2m2 0h2m1 0h1m1 0h3m1 0h2m2 0h1m5 0h1m3 0h3m-40 1h1m1 0h1m2 0h2m1 0h2m1 0h2m1 0h3m1 0h1m1 0h1m2 0h1m4 0h3m1 0h3m2 0h2m-40 1h1m1 0h1m1 0h1m4 0h3m4 0h1m3 0h1m1 0h1m1 0h1m2 0h5m1 0h3m3 0h1m-40 1h2m2 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h2m2 0h1m2 0h1m1 0h2m2 0h1m1 0h1m1 0h1m4 0h2m-41 1h2m2 0h2m3 0h3m3 0h3m3 0h2m2 0h1m1 0h3m2 0h4m1 0h1m1 0h1m-40 1h1m1 0h1m1 0h3m2 0h2m1 0h4m1 0h1m1 0h1m1 0h1m1 0h1m4 0h1m2 0h1m1 0h1m1 0h2m3 0h1m-41 1h4m1 0h1m1 0h3m1 0h1m1 0h1m3 0h1m3 0h1m1 0h1m4 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m-41 1h2m2 0h1m1 0h1m2 0h2m2 0h1m3 0h2m5 0h1m3 0h1m6 0h2m3 0h1m-41 1h4m1 0h1m1 0h1m3 0h1m1 0h2m1 0h3m3 0h4m1 0h2m1 0h2m2 0h2m1 0h1m1 0h1m-40 1h1m1 0h1m3 0h1m3 0h1m1 0h1m2 0h1m2 0h2m1 0h2m2 0h8m1 0h1m2 0h2m-36 1h1m1 0h1m4 0h1m1 0h2m3 0h6m2 0h1m1 0h4m3 0h2m1 0h1m1 0h1m-40 1h1m3 0h1m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m2 0h1m1 0h2m1 0h3m1 0h2m1 0h6m2 0h1m-40 1h1m1 0h2m1 0h1m1 0h2m5 0h1m3 0h1m5 0h3m2 0h1m4 0h3m1 0h3m-39 1h3m1 0h3m3 0h1m1 0h2m3 0h1m2 0h9m1 0h3m-34 1h1m1 0h1m4 0h2m1 0h4m1 0h1m2 0h1m3 0h1m5 0h2m1 0h2m3 0h1m1 0h1m-38 1h5m1 0h1m2 0h1m3 0h1m1 0h2m2 0h1m5 0h1m2 0h1m2 0h1m1 0h1m1 0h1m2 0h1m-38 1h1m1 0h1m2 0h1m1 0h5m1 0h3m1 0h2m1 0h8m3 0h1m1 0h1m2 0h1m-39 1h1m2 0h4m1 0h4m1 0h1m2 0h1m2 0h3m2 0h1m3 0h2m1 0h2m1 0h1m1 0h3m-39 1h2m1 0h2m2 0h1m1 0h4m4 0h2m5 0h2m1 0h4m5 0h1m1 0h2m-41 1h1m3 0h3m1 0h1m2 0h2m1 0h2m1 0h2m2 0h1m1 0h2m1 0h3m3 0h3m1 0h1m1 0h3m-39 1h1m2 0h1m1 0h1m4 0h1m1 0h1m1 0h2m1 0h3m1 0h2m2 0h3m1 0h1m1 0h3m3 0h2m-41 1h1m2 0h1m2 0h2m1 0h3m2 0h1m1 0h1m4 0h1m3 0h4m1 0h1m1 0h9m-33 1h1m2 0h2m5 0h1m1 0h1m1 0h5m1 0h3m1 0h1m3 0h1m3 0h1m-41 1h7m4 0h4m1 0h4m1 0h2m2 0h1m4 0h1m1 0h1m1 0h1m1 0h3m-39 1h1m5 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h2m3 0h4m-40 1h1m1 0h3m1 0h1m4 0h1m2 0h1m1 0h1m1 0h1m1 0h1m3 0h4m2 0h1m1 0h5m2 0h1m-40 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m2 0h2m2 0h4m1 0h1m2 0h1m1 0h3m1 0h3m-40 1h1m1 0h3m1 0h1m3 0h2m10 0h2m2 0h1m1 0h6m2 0h5m-41 1h1m5 0h1m4 0h1m1 0h3m4 0h1m2 0h1m3 0h1m4 0h1m3 0h1m2 0h1m-40 1h7m1 0h2m1 0h1m1 0h2m2 0h1m1 0h2m2 0h2m5 0h3m3 0h2m1 0h1"/></svg>',
   },
 
   vcard: {
     filename: "kiyota_kemmei",
-    org: "株式会社清田自動車",
-    note: "株式会社清田自動車 代表取締役 / 合同会社WBT 代表社員",
+    org: "合同会社WBT",
   },
 
   updates: [
